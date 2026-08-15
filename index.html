@@ -3,8 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5, user-scalable=yes">
-    <title>COLAB HOT PRO | Premium Digital Tools</title>
-    <meta name="description" content="Premium digital solutions for automation, management, and high performance. Exclusive tools, total security, and automatic delivery.">
+    <title>COLAB HOT PRO | Digital Tools & Automation</title>
+    <meta name="description" content="Premium digital solutions for Telegram automation, channel management, and high-return tools. 100% secure, crypto payments, automated delivery.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%237c3aed'/%3E%3Ctext x='50' y='65' font-size='48' font-family='Arial' font-weight='bold' fill='white' text-anchor='middle'%3EC%3C/text%3E%3C/svg%3E" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -16,6 +17,7 @@
             --primary-light: #a78bfa;
             --primary-glow: rgba(124, 58, 237, 0.3);
             --secondary: #8b5cf6;
+            --accent: #6d28d9;
             --blue: #3b82f6;
             --green: #10b981;
             --red: #ef4444;
@@ -59,28 +61,29 @@
         img { -webkit-user-drag: none; user-drag: none; pointer-events: auto; }
         button, a, select, input { -webkit-tap-highlight-color: transparent; -webkit-touch-callout: none; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; }
         input[type="text"], input[type="email"], input[type="number"], textarea { -webkit-user-select: text; -moz-user-select: text; -ms-user-select: text; user-select: text; }
-        header { background-color: rgba(10, 10, 18, 0.9); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; border-bottom: 1px solid rgba(124, 58, 237, 0.12); transition: var(--transition); box-shadow: 0 1px 20px rgba(0,0,0,0.2); }
+        header { background-color: rgba(10, 10, 18, 0.92); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; border-bottom: 1px solid rgba(124, 58, 237, 0.12); transition: var(--transition); box-shadow: 0 1px 20px rgba(0,0,0,0.2); }
         .header-container { display: flex; justify-content: space-between; align-items: center; padding: 16px 0; }
         .logo { font-size: 1.7rem; font-weight: 700; color: var(--light); display: flex; align-items: center; text-decoration: none; pointer-events: auto; font-family: 'Space Grotesk', sans-serif; letter-spacing: -0.5px; }
+        .logo-icon { background: linear-gradient(135deg, var(--primary), var(--secondary)); width: 38px; height: 38px; border-radius: 10px; display: flex; align-items: center; justify-content: center; margin-right: 10px; font-size: 1.1rem; color: white; }
         .logo span { color: var(--primary-light); margin-left: 4px; }
-        .logo .pro-badge { background: linear-gradient(135deg, var(--primary), var(--secondary)); color: white; font-size: 0.65rem; padding: 3px 8px; border-radius: 4px; margin-left: 8px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; }
-        .nav-links { display: flex; align-items: center; gap: 32px; }
-        .nav-link { color: var(--muted); text-decoration: none; font-weight: 500; font-size: 0.92rem; transition: var(--transition); position: relative; letter-spacing: 0.2px; }
+        .logo .pro-badge { background: linear-gradient(135deg, var(--primary), var(--secondary)); color: white; font-size: 0.6rem; padding: 3px 8px; border-radius: 4px; margin-left: 8px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; }
+        .nav-links { display: flex; align-items: center; gap: 28px; }
+        .nav-link { color: var(--muted); text-decoration: none; font-weight: 500; font-size: 0.9rem; transition: var(--transition); position: relative; letter-spacing: 0.2px; }
         .nav-link:hover { color: var(--light); }
         .nav-link::after { content: ''; position: absolute; bottom: -5px; left: 0; width: 0; height: 2px; background: linear-gradient(90deg, var(--primary), var(--secondary)); transition: var(--transition); border-radius: 2px; }
         .nav-link:hover::after { width: 100%; }
         .mobile-menu-btn { display: none; background: none; border: none; color: var(--light); font-size: 1.7rem; cursor: pointer; padding: 4px; }
-        .hero { padding: 90px 0 70px; text-align: center; position: relative; overflow: hidden; }
+        .hero { padding: 80px 0 60px; text-align: center; position: relative; overflow: hidden; }
         .hero::before { content: ''; position: absolute; top: -40%; left: -20%; width: 140%; height: 180%; background: radial-gradient(circle at 30% 30%, rgba(124, 58, 237, 0.15) 0%, transparent 45%), radial-gradient(circle at 70% 60%, rgba(139, 92, 246, 0.08) 0%, transparent 40%); z-index: -1; pointer-events: none; animation: heroGlow 8s ease-in-out infinite alternate; }
         @keyframes heroGlow { 0% { transform: scale(1); opacity: 0.8; } 100% { transform: scale(1.1); opacity: 1; } }
-        .hero h1 { font-size: clamp(2.4rem, 6vw, 3.8rem); margin-bottom: 18px; background: linear-gradient(135deg, #f0eaff 0%, #d8ccff 30%, #b39dfc 60%, #8b5cf6 100%); -webkit-background-clip: text; background-clip: text; color: transparent; line-height: 1.15; letter-spacing: -1px; }
-        .hero p { font-size: clamp(1.05rem, 2.5vw, 1.2rem); color: var(--muted); max-width: 750px; margin: 0 auto 40px; font-weight: 400; }
-        .hero-badges { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; margin-bottom: 44px; }
-        .badge { display: flex; align-items: center; gap: 10px; padding: 12px 20px; background: rgba(124, 58, 237, 0.06); border: 1px solid rgba(124, 58, 237, 0.2); border-radius: 50px; font-size: 0.88rem; font-weight: 500; color: var(--muted-light); transition: var(--transition); backdrop-filter: blur(5px); -webkit-backdrop-filter: blur(5px); }
+        .hero h1 { font-size: clamp(2.2rem, 5.5vw, 3.5rem); margin-bottom: 16px; background: linear-gradient(135deg, #f0eaff 0%, #d8ccff 30%, #b39dfc 60%, #8b5cf6 100%); -webkit-background-clip: text; background-clip: text; color: transparent; line-height: 1.15; letter-spacing: -1px; }
+        .hero p { font-size: clamp(1rem, 2.5vw, 1.15rem); color: var(--muted); max-width: 700px; margin: 0 auto 36px; font-weight: 400; }
+        .hero-badges { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-bottom: 40px; }
+        .badge { display: flex; align-items: center; gap: 8px; padding: 10px 18px; background: rgba(124, 58, 237, 0.06); border: 1px solid rgba(124, 58, 237, 0.2); border-radius: 50px; font-size: 0.82rem; font-weight: 500; color: var(--muted-light); transition: var(--transition); backdrop-filter: blur(5px); -webkit-backdrop-filter: blur(5px); }
         .badge:hover { background: rgba(124, 58, 237, 0.12); border-color: rgba(124, 58, 237, 0.4); color: var(--light); transform: translateY(-2px); }
-        .badge i { color: var(--primary-light); font-size: 1.1rem; }
-        .hero-cta { display: flex; justify-content: center; gap: 18px; flex-wrap: wrap; }
-        .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 15px 32px; border-radius: var(--radius-sm); font-weight: 600; font-size: 1rem; text-decoration: none; transition: var(--transition); cursor: pointer; border: none; font-family: 'Inter', sans-serif; text-align: center; letter-spacing: 0.2px; position: relative; overflow: hidden; }
+        .badge i { color: var(--primary-light); font-size: 1rem; }
+        .hero-cta { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; }
+        .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 14px 28px; border-radius: var(--radius-sm); font-weight: 600; font-size: 0.95rem; text-decoration: none; transition: var(--transition); cursor: pointer; border: none; font-family: 'Inter', sans-serif; text-align: center; letter-spacing: 0.2px; position: relative; overflow: hidden; }
         .btn::before { content: ''; position: absolute; top: 0; left: -100%; width: 100%; height: 100%; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.1), transparent); transition: left 0.5s ease; }
         .btn:hover::before { left: 100%; }
         .btn-primary { background: linear-gradient(135deg, var(--primary), var(--secondary)); color: white; box-shadow: 0 6px 25px var(--primary-glow); }
@@ -89,185 +92,184 @@
         .btn-secondary:hover { background-color: rgba(124, 58, 237, 0.08); border-color: var(--primary); }
         .btn-gold { background: linear-gradient(135deg, #fbbf24, #f59e0b); color: #1a1a1a; font-weight: 700; box-shadow: 0 6px 20px rgba(245, 158, 11, 0.3); }
         .btn-gold:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(245, 158, 11, 0.45); }
-        .btn-small { padding: 10px 18px; font-size: 0.88rem; border-radius: 8px; }
-        .promo-timer { background: linear-gradient(135deg, rgba(124, 58, 237, 0.08), rgba(139, 92, 246, 0.04)); border: 1.5px solid rgba(245, 158, 11, 0.25); border-radius: 50px; padding: 16px 28px; margin: 0 auto 50px; max-width: 560px; display: flex; align-items: center; justify-content: center; gap: 18px; box-shadow: 0 4px 25px rgba(245, 158, 11, 0.1); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
-        .promo-timer i { color: var(--gold); font-size: 1.7rem; }
-        .timer-text { font-size: 1.1rem; font-weight: 600; color: var(--light); white-space: nowrap; }
-        .timer-clock { background: var(--darker); padding: 6px 18px; border-radius: 40px; font-family: 'Space Grotesk', monospace; font-size: 1.7rem; font-weight: 700; color: var(--gold); letter-spacing: 2px; border: 1px solid rgba(245, 158, 11, 0.3); }
-        .section { padding: 70px 0; }
-        .section-title { text-align: center; margin-bottom: 50px; }
-        .section-title h2 { font-size: clamp(1.9rem, 3.8vw, 2.5rem); margin-bottom: 12px; color: var(--light); letter-spacing: -0.5px; }
-        .section-title p { color: var(--muted); max-width: 600px; margin: 0 auto; font-size: 1rem; font-weight: 300; }
-        .products-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 24px; margin-bottom: 40px; }
+        .btn-small { padding: 9px 16px; font-size: 0.82rem; border-radius: 8px; }
+        .btn:disabled { opacity: 0.6; cursor: not-allowed; transform: none !important; box-shadow: none !important; }
+        .promo-timer { background: linear-gradient(135deg, rgba(124, 58, 237, 0.08), rgba(139, 92, 246, 0.04)); border: 1.5px solid rgba(245, 158, 11, 0.25); border-radius: 50px; padding: 14px 26px; margin: 0 auto 40px; max-width: 520px; display: flex; align-items: center; justify-content: center; gap: 16px; box-shadow: 0 4px 25px rgba(245, 158, 11, 0.1); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+        .promo-timer i { color: var(--gold); font-size: 1.6rem; }
+        .timer-text { font-size: 1rem; font-weight: 600; color: var(--light); white-space: nowrap; }
+        .timer-clock { background: var(--darker); padding: 5px 16px; border-radius: 40px; font-family: 'Space Grotesk', monospace; font-size: 1.6rem; font-weight: 700; color: var(--gold); letter-spacing: 2px; border: 1px solid rgba(245, 158, 11, 0.3); }
+        .section { padding: 65px 0; }
+        .section-title { text-align: center; margin-bottom: 45px; }
+        .section-title h2 { font-size: clamp(1.8rem, 3.5vw, 2.4rem); margin-bottom: 10px; color: var(--light); letter-spacing: -0.5px; }
+        .section-title p { color: var(--muted); max-width: 580px; margin: 0 auto; font-size: 0.95rem; font-weight: 300; }
+        .products-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 22px; margin-bottom: 30px; }
         .product-card { background-color: var(--card); border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--border); transition: var(--transition); position: relative; display: flex; flex-direction: column; height: 100%; box-shadow: 0 2px 12px rgba(0,0,0,0.08); backdrop-filter: blur(5px); }
         .product-card:hover { transform: translateY(-5px); border-color: rgba(124, 58, 237, 0.5); box-shadow: var(--shadow-md); background-color: var(--card-hover); }
         .product-card.special-card { border: 1.5px solid rgba(245, 158, 11, 0.25); background: linear-gradient(145deg, #12121f, #1a1a2e); }
         .product-card.special-card:hover { border-color: rgba(245, 158, 11, 0.5); box-shadow: 0 12px 35px rgba(245, 158, 11, 0.12); }
-        .product-badge { position: absolute; top: 14px; left: 14px; padding: 5px 12px; border-radius: 30px; font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.4px; z-index: 2; box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
+        .product-badge { position: absolute; top: 14px; left: 14px; padding: 5px 12px; border-radius: 30px; font-size: 0.65rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.4px; z-index: 2; box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
         .badge-best { background-color: #ef4444; color: white; }
         .badge-new { background-color: #3b82f6; color: white; }
         .badge-promo { background: linear-gradient(135deg, #f59e0b, #ef4444); color: white; }
         .badge-special { background: linear-gradient(135deg, #fbbf24, #f59e0b); color: #1a1a1a; }
         .badge-promo-limitada { background: #ef4444; color: white; box-shadow: 0 0 14px rgba(239, 68, 68, 0.5); border: 1px solid #fca5a5; }
-        .product-image { height: 170px; background: linear-gradient(135deg, rgba(124, 58, 237, 0.15), rgba(139, 92, 246, 0.04)); display: flex; align-items: center; justify-content: center; font-size: 3rem; color: var(--primary-light); pointer-events: none; border-bottom: 1px solid var(--border); transition: var(--transition); }
+        .product-image { height: 160px; background: linear-gradient(135deg, rgba(124, 58, 237, 0.15), rgba(139, 92, 246, 0.04)); display: flex; align-items: center; justify-content: center; font-size: 2.8rem; color: var(--primary-light); pointer-events: none; border-bottom: 1px solid var(--border); transition: var(--transition); }
         .product-card:hover .product-image { color: #c4b5fd; }
         .special-card .product-image { background: linear-gradient(135deg, rgba(245, 158, 11, 0.1), rgba(245, 158, 11, 0.02)); color: var(--gold); }
-        .product-info { padding: 22px 22px 24px; flex: 1; display: flex; flex-direction: column; }
-        .product-info h3 { font-size: 1.25rem; margin-bottom: 12px; color: var(--light); line-height: 1.35; font-weight: 600; }
-        .product-price { margin-bottom: 18px; display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px; }
-        .current-price { font-size: 1.9rem; font-weight: 700; color: var(--primary-light); font-family: 'Space Grotesk', sans-serif; line-height: 1.1; }
+        .product-info { padding: 20px 20px 22px; flex: 1; display: flex; flex-direction: column; }
+        .product-info h3 { font-size: 1.2rem; margin-bottom: 10px; color: var(--light); line-height: 1.35; font-weight: 600; }
+        .product-price { margin-bottom: 16px; display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px; }
+        .current-price { font-size: 1.8rem; font-weight: 700; color: var(--primary-light); font-family: 'Space Grotesk', sans-serif; line-height: 1.1; }
         .special-card .current-price { color: var(--gold); }
-        .original-price { font-size: 0.95rem; text-decoration: line-through; color: var(--muted); opacity: 0.7; }
-        .product-features { margin-bottom: 22px; flex: 1; }
-        .feature { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 7px; font-size: 0.9rem; color: var(--muted); line-height: 1.5; }
-        .feature i { color: var(--primary-light); margin-top: 3px; flex-shrink: 0; font-size: 0.95rem; }
+        .original-price { font-size: 0.9rem; text-decoration: line-through; color: var(--muted); opacity: 0.7; }
+        .product-features { margin-bottom: 18px; flex: 1; }
+        .feature { display: flex; align-items: flex-start; gap: 8px; margin-bottom: 6px; font-size: 0.85rem; color: var(--muted); line-height: 1.5; }
+        .feature i { color: var(--primary-light); margin-top: 3px; flex-shrink: 0; font-size: 0.9rem; }
         .special-card .feature i { color: var(--gold); }
-        .product-actions { display: flex; flex-direction: column; gap: 10px; margin-top: auto; }
-        .btn-buy, .btn-special-buy { width: 100%; padding: 14px; font-size: 0.98rem; border-radius: var(--radius-sm); }
-        .select-option { width: 100%; padding: 12px 16px; border-radius: var(--radius-sm); background-color: var(--darker); color: var(--light); border: 1px solid var(--border); margin-bottom: 10px; font-size: 0.92rem; cursor: pointer; font-family: 'Inter', sans-serif; transition: var(--transition); appearance: none; -webkit-appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12' fill='none'%3E%3Cpath d='M2 4l4 4 4-4' stroke='%23a0a0b8' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 16px center; }
+        .product-actions { display: flex; flex-direction: column; gap: 8px; margin-top: auto; }
+        .btn-buy, .btn-special-buy { width: 100%; padding: 13px; font-size: 0.92rem; border-radius: var(--radius-sm); }
+        .select-option { width: 100%; padding: 11px 14px; border-radius: var(--radius-sm); background-color: var(--darker); color: var(--light); border: 1px solid var(--border); margin-bottom: 8px; font-size: 0.88rem; cursor: pointer; font-family: 'Inter', sans-serif; transition: var(--transition); appearance: none; -webkit-appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12' fill='none'%3E%3Cpath d='M2 4l4 4 4-4' stroke='%23a0a0b8' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 14px center; }
         .select-option:focus { outline: none; border-color: var(--primary); box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.15); }
-        .video-container { margin: 14px 0 12px; border-radius: var(--radius-sm); overflow: hidden; background-color: #000; position: relative; padding-bottom: 56.25%; height: 0; border: 1px solid var(--border); }
+        .video-container { margin: 12px 0 10px; border-radius: var(--radius-sm); overflow: hidden; background-color: #000; position: relative; padding-bottom: 56.25%; height: 0; border: 1px solid var(--border); }
         .video-container iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none; }
-        .kl-section-header { text-align: center; margin-bottom: 40px; }
-        .kl-section-header h2 { font-size: clamp(2rem, 4vw, 2.6rem); color: var(--gold); margin-bottom: 8px; letter-spacing: -0.5px; }
-        .kl-section-header p { color: var(--muted); font-size: 1rem; max-width: 650px; margin: 0 auto; }
-        .no-test-warning { background: rgba(239, 68, 68, 0.08); border: 1px solid rgba(239, 68, 68, 0.3); border-radius: var(--radius-md); padding: 16px 20px; margin-bottom: 30px; text-align: center; font-weight: 700; color: #fca5a5; font-size: 1.1rem; letter-spacing: 1px; text-transform: uppercase; animation: warningPulse 2s ease-in-out infinite; }
+        .kl-section-header { text-align: center; margin-bottom: 36px; }
+        .kl-section-header h2 { font-size: clamp(1.9rem, 3.8vw, 2.5rem); color: var(--gold); margin-bottom: 8px; letter-spacing: -0.5px; }
+        .kl-section-header p { color: var(--muted); font-size: 0.95rem; max-width: 620px; margin: 0 auto; }
+        .no-test-warning { background: rgba(239, 68, 68, 0.08); border: 1px solid rgba(239, 68, 68, 0.3); border-radius: var(--radius-md); padding: 14px 18px; margin-bottom: 28px; text-align: center; font-weight: 700; color: #fca5a5; font-size: 1rem; letter-spacing: 1px; text-transform: uppercase; animation: warningPulse 2s ease-in-out infinite; }
         .no-test-warning i { margin-right: 8px; }
         @keyframes warningPulse { 0%, 100% { box-shadow: 0 0 10px rgba(239, 68, 68, 0.2); } 50% { box-shadow: 0 0 25px rgba(239, 68, 68, 0.5); } }
-        .channel-links { padding: 70px 0; background-color: rgba(17, 17, 28, 0.6); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
-        .channels-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 26px; }
-        .channel-card { background-color: var(--card); border-radius: var(--radius-lg); padding: 32px 26px; text-align: center; border: 1px solid var(--border); transition: var(--transition); box-shadow: 0 2px 10px rgba(0,0,0,0.06); }
+        .channel-links { padding: 65px 0; background-color: rgba(17, 17, 28, 0.6); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+        .channels-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 22px; }
+        .channel-card { background-color: var(--card); border-radius: var(--radius-lg); padding: 28px 22px; text-align: center; border: 1px solid var(--border); transition: var(--transition); box-shadow: 0 2px 10px rgba(0,0,0,0.06); }
         .channel-card:hover { transform: translateY(-5px); border-color: rgba(124, 58, 237, 0.4); box-shadow: var(--shadow-md); }
-        .channel-card i { font-size: 2.8rem; color: var(--primary-light); margin-bottom: 18px; }
-        .channel-card h3 { margin-bottom: 10px; font-size: 1.3rem; }
-        .channel-card p { color: var(--muted); margin-bottom: 22px; font-size: 0.92rem; }
-        .security { padding: 70px 0; }
-        .security-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 22px; }
-        .security-item { text-align: center; padding: 30px 22px; background-color: var(--card); border-radius: var(--radius-lg); border: 1px solid var(--border); transition: var(--transition); }
+        .channel-card i { font-size: 2.4rem; color: var(--primary-light); margin-bottom: 16px; }
+        .channel-card h3 { margin-bottom: 8px; font-size: 1.2rem; }
+        .channel-card p { color: var(--muted); margin-bottom: 20px; font-size: 0.88rem; }
+        .security { padding: 65px 0; }
+        .security-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+        .security-item { text-align: center; padding: 26px 20px; background-color: var(--card); border-radius: var(--radius-lg); border: 1px solid var(--border); transition: var(--transition); }
         .security-item:hover { border-color: rgba(16, 185, 129, 0.4); box-shadow: 0 6px 20px rgba(16, 185, 129, 0.08); transform: translateY(-3px); }
-        .security-item i { font-size: 2.2rem; color: var(--green); margin-bottom: 18px; }
-        .security-item h3 { margin-bottom: 8px; font-size: 1.15rem; }
-        .security-item p { color: var(--muted); font-size: 0.88rem; }
-        .testimonials { padding: 70px 0; background-color: rgba(17, 17, 28, 0.6); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
-        .testimonials-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 22px; }
-        .testimonial-card { background-color: var(--card); border-radius: var(--radius-lg); padding: 28px 24px; border: 1px solid var(--border); position: relative; transition: var(--transition); }
+        .security-item i { font-size: 2rem; color: var(--green); margin-bottom: 16px; }
+        .security-item h3 { margin-bottom: 6px; font-size: 1.05rem; }
+        .security-item p { color: var(--muted); font-size: 0.82rem; }
+        .testimonials { padding: 65px 0; background-color: rgba(17, 17, 28, 0.6); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+        .testimonials-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px; }
+        .testimonial-card { background-color: var(--card); border-radius: var(--radius-lg); padding: 24px 20px; border: 1px solid var(--border); position: relative; transition: var(--transition); }
         .testimonial-card:hover { border-color: rgba(124, 58, 237, 0.3); box-shadow: var(--shadow-sm); }
-        .testimonial-card::before { content: '"'; position: absolute; top: 12px; left: 18px; font-size: 4rem; color: rgba(124, 58, 237, 0.08); font-family: serif; line-height: 1; }
-        .testimonial-text { margin-bottom: 18px; font-style: italic; color: var(--muted); line-height: 1.6; position: relative; z-index: 1; font-size: 0.92rem; }
-        .testimonial-author { font-weight: 600; color: var(--primary-light); text-align: right; font-size: 0.88rem; }
-        .faq { padding: 70px 0; }
-        .faq-item { margin-bottom: 14px; border: 1px solid var(--border); border-radius: var(--radius-md); overflow: hidden; background-color: var(--card); transition: var(--transition); }
+        .testimonial-card::before { content: '"'; position: absolute; top: 10px; left: 16px; font-size: 3.5rem; color: rgba(124, 58, 237, 0.08); font-family: serif; line-height: 1; }
+        .testimonial-text { margin-bottom: 14px; font-style: italic; color: var(--muted); line-height: 1.6; position: relative; z-index: 1; font-size: 0.88rem; }
+        .testimonial-author { font-weight: 600; color: var(--primary-light); text-align: right; font-size: 0.82rem; }
+        .faq { padding: 65px 0; }
+        .faq-item { margin-bottom: 12px; border: 1px solid var(--border); border-radius: var(--radius-md); overflow: hidden; background-color: var(--card); transition: var(--transition); }
         .faq-item:hover { border-color: var(--border-light); }
-        .faq-question { padding: 18px 22px; font-weight: 600; cursor: pointer; display: flex; justify-content: space-between; align-items: center; transition: var(--transition); font-size: 0.98rem; color: var(--light); }
+        .faq-question { padding: 16px 20px; font-weight: 600; cursor: pointer; display: flex; justify-content: space-between; align-items: center; transition: var(--transition); font-size: 0.92rem; color: var(--light); }
         .faq-question:hover { background-color: rgba(124, 58, 237, 0.04); }
-        .faq-question i { transition: var(--transition); font-size: 1.1rem; color: var(--muted); }
-        .faq-answer { padding: 0 22px; max-height: 0; overflow: hidden; transition: max-height 0.4s ease, padding 0.3s ease; color: var(--muted); line-height: 1.7; background-color: rgba(5, 5, 10, 0.4); font-size: 0.92rem; }
+        .faq-question i { transition: var(--transition); font-size: 1rem; color: var(--muted); }
+        .faq-answer { padding: 0 20px; max-height: 0; overflow: hidden; transition: max-height 0.4s ease, padding 0.3s ease; color: var(--muted); line-height: 1.7; background-color: rgba(5, 5, 10, 0.4); font-size: 0.88rem; }
         .faq-item.active .faq-question { background-color: rgba(124, 58, 237, 0.06); }
         .faq-item.active .faq-question i { transform: rotate(180deg); color: var(--primary-light); }
-        .faq-item.active .faq-answer { padding: 0 22px 20px; max-height: 500px; }
+        .faq-item.active .faq-answer { padding: 0 20px 18px; max-height: 500px; }
         .modal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(5, 5, 10, 0.96); z-index: 2000; align-items: flex-start; justify-content: center; padding: 20px; overflow-y: auto; backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
         .modal.active { display: flex; }
-        .modal-content { background-color: var(--card); border-radius: var(--radius-xl); padding: 36px 30px; max-width: 600px; width: 100%; position: relative; border: 1px solid var(--border-light); box-shadow: var(--shadow-lg); margin: auto; animation: modalIn 0.3s ease; }
+        .modal-content { background-color: var(--card); border-radius: var(--radius-xl); padding: 32px 26px; max-width: 520px; width: 100%; position: relative; border: 1px solid var(--border-light); box-shadow: var(--shadow-lg); margin: auto; animation: modalIn 0.3s ease; }
         @keyframes modalIn { from { opacity: 0; transform: scale(0.95); } to { opacity: 1; transform: scale(1); } }
-        .close-modal { position: absolute; top: 14px; right: 18px; font-size: 2rem; color: var(--muted); background: none; border: none; cursor: pointer; transition: var(--transition); line-height: 1; }
+        .close-modal { position: absolute; top: 12px; right: 16px; font-size: 1.8rem; color: var(--muted); background: none; border: none; cursor: pointer; transition: var(--transition); line-height: 1; }
         .close-modal:hover { color: var(--light); transform: rotate(90deg); }
-        .modal-title { font-size: 1.7rem; margin-bottom: 6px; text-align: center; color: var(--light); font-weight: 600; }
-        .modal-subtitle { text-align: center; color: var(--muted); margin-bottom: 24px; font-size: 0.92rem; }
-        .modal-product-info { background-color: rgba(124, 58, 237, 0.08); padding: 16px 20px; border-radius: var(--radius-md); display: flex; justify-content: space-between; align-items: center; margin-bottom: 22px; border: 1px solid rgba(124, 58, 237, 0.15); flex-wrap: wrap; gap: 8px; }
-        .modal-product-name { font-weight: 600; color: var(--light); font-size: 1.05rem; }
-        .modal-product-price { font-weight: 700; color: var(--primary-light); font-family: 'Space Grotesk', sans-serif; font-size: 1.35rem; }
-        .payment-tabs { display: grid; grid-template-columns: 1fr; gap: 12px; margin-bottom: 24px; }
-        .payment-tab { padding: 16px; text-align: center; background-color: var(--darker); border: 2px solid var(--border); border-radius: var(--radius-md); cursor: pointer; font-weight: 700; font-size: 0.95rem; color: var(--muted); transition: var(--transition); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; }
-        .payment-tab:hover { border-color: var(--border-light); color: var(--light); }
-        .payment-tab.active { background-color: rgba(245, 158, 11, 0.1); border-color: var(--gold); color: var(--gold); box-shadow: 0 0 20px rgba(245, 158, 11, 0.15); }
-        .payment-tab i { font-size: 1.4rem; }
-        .payment-tab span { font-size: 0.8rem; font-weight: 500; color: var(--muted); }
-        .payment-tab.active span { color: var(--gold); }
-        .payment-pane { display: none; }
-        .payment-pane.active { display: block; }
-        .crypto-box { background-color: var(--darker); border-radius: var(--radius-md); padding: 20px; text-align: center; border: 1px solid var(--border); }
-        .crypto-amount-label { font-size: 0.9rem; color: var(--muted); margin-bottom: 8px; }
-        .crypto-amount { font-size: 2.2rem; font-weight: 700; color: var(--gold); font-family: 'Space Grotesk', sans-serif; margin-bottom: 4px; }
-        .crypto-currency { font-size: 1rem; color: var(--muted); margin-bottom: 16px; }
-        .crypto-address-label { font-size: 0.85rem; font-weight: 600; color: var(--muted); text-align: left; margin-bottom: 6px; }
-        .crypto-address { background-color: var(--dark); padding: 12px; border-radius: var(--radius-sm); border: 1px solid var(--border); font-family: 'Space Grotesk', monospace; font-size: 0.85rem; word-break: break-all; color: var(--light); margin-bottom: 14px; text-align: left; }
-        .btn-copiar-crypto { width: 100%; padding: 12px; background-color: rgba(245, 158, 11, 0.1); color: var(--gold); border: 1px solid rgba(245, 158, 11, 0.3); border-radius: var(--radius-sm); font-weight: 600; cursor: pointer; transition: var(--transition); display: flex; align-items: center; justify-content: center; gap: 6px; font-size: 0.9rem; font-family: 'Inter', sans-serif; }
+        .modal-title { font-size: 1.5rem; margin-bottom: 4px; text-align: center; color: var(--light); font-weight: 600; }
+        .modal-subtitle { text-align: center; color: var(--muted); margin-bottom: 20px; font-size: 0.88rem; }
+        .modal-product-info { background-color: rgba(245, 158, 11, 0.08); padding: 14px 18px; border-radius: var(--radius-md); display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; border: 1px solid rgba(245, 158, 11, 0.15); flex-wrap: wrap; gap: 8px; }
+        .modal-product-name { font-weight: 600; color: var(--light); font-size: 1rem; }
+        .modal-product-price { font-weight: 700; color: var(--gold); font-family: 'Space Grotesk', sans-serif; font-size: 1.2rem; }
+        .crypto-box { background-color: var(--darker); border-radius: var(--radius-md); padding: 18px; text-align: center; border: 1px solid var(--border); }
+        .crypto-amount-label { font-size: 0.85rem; color: var(--muted); margin-bottom: 4px; }
+        .crypto-amount { font-size: 2rem; font-weight: 700; color: var(--gold); font-family: 'Space Grotesk', sans-serif; margin-bottom: 2px; }
+        .crypto-currency { font-size: 0.9rem; color: var(--muted); margin-bottom: 14px; }
+        .crypto-address-label { font-size: 0.8rem; font-weight: 600; color: var(--muted); text-align: left; margin-bottom: 4px; }
+        .crypto-address { background-color: var(--dark); padding: 10px 12px; border-radius: var(--radius-sm); border: 1px solid var(--border); font-family: 'Space Grotesk', monospace; font-size: 0.8rem; word-break: break-all; color: var(--light); margin-bottom: 10px; text-align: left; }
+        .btn-copiar-crypto { width: 100%; padding: 10px; background-color: rgba(245, 158, 11, 0.1); color: var(--gold); border: 1px solid rgba(245, 158, 11, 0.3); border-radius: var(--radius-sm); font-weight: 600; cursor: pointer; transition: var(--transition); display: flex; align-items: center; justify-content: center; gap: 6px; font-size: 0.85rem; font-family: 'Inter', sans-serif; }
         .btn-copiar-crypto:hover { background-color: var(--gold); color: #1a1a1a; }
         .btn-copiar-crypto.copied { background-color: var(--green); border-color: var(--green); color: white; }
-        .crypto-note { font-size: 0.75rem; color: var(--muted); margin-top: 12px; display: flex; align-items: flex-start; gap: 6px; text-align: left; }
+        .crypto-note { font-size: 0.72rem; color: var(--muted); margin-top: 10px; display: flex; align-items: flex-start; gap: 6px; text-align: left; }
         .crypto-note i { color: var(--gold); margin-top: 2px; flex-shrink: 0; }
-        .modal-telegram { margin-top: 24px; padding-top: 18px; border-top: 1px solid var(--border); text-align: center; }
-        .modal-telegram p { color: var(--muted); font-size: 0.85rem; margin-bottom: 10px; }
-        footer { background-color: var(--darker); padding: 55px 0 28px; border-top: 1px solid var(--border); }
-        .footer-content { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 36px; margin-bottom: 36px; }
-        .footer-column h4 { margin-bottom: 16px; font-size: 1.1rem; color: var(--light); font-weight: 600; }
-        .footer-column p { color: var(--muted); font-size: 0.88rem; line-height: 1.6; }
+        .txid-input-group { margin-top: 14px; }
+        .txid-input-group label { display: block; font-size: 0.78rem; font-weight: 600; color: var(--muted); text-align: left; margin-bottom: 4px; }
+        .txid-input-group input { width: 100%; padding: 10px 12px; border-radius: var(--radius-sm); border: 1px solid var(--border); background: var(--dark); color: var(--light); font-family: 'Space Grotesk', monospace; font-size: 0.85rem; transition: var(--transition); }
+        .txid-input-group input:focus { outline: none; border-color: var(--gold); box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.15); }
+        .btn-verify-crypto { width: 100%; padding: 12px; background: linear-gradient(135deg, var(--gold), var(--gold-dark)); color: #1a1a1a; border: none; border-radius: var(--radius-sm); font-weight: 700; cursor: pointer; transition: var(--transition); font-size: 0.9rem; margin-top: 10px; font-family: 'Inter', sans-serif; }
+        .btn-verify-crypto:hover { transform: translateY(-1px); box-shadow: 0 4px 15px rgba(245, 158, 11, 0.3); }
+        .modal-telegram { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--border); text-align: center; }
+        .modal-telegram p { color: var(--muted); font-size: 0.8rem; margin-bottom: 8px; }
+        footer { background-color: var(--darker); padding: 50px 0 25px; border-top: 1px solid var(--border); }
+        .footer-content { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 30px; margin-bottom: 32px; }
+        .footer-column h4 { margin-bottom: 14px; font-size: 1rem; color: var(--light); font-weight: 600; }
+        .footer-column p { color: var(--muted); font-size: 0.82rem; line-height: 1.6; }
         .footer-links { list-style: none; }
-        .footer-links li { margin-bottom: 8px; }
-        .footer-links a { color: var(--muted); text-decoration: none; transition: var(--transition); font-size: 0.88rem; }
+        .footer-links li { margin-bottom: 7px; }
+        .footer-links a { color: var(--muted); text-decoration: none; transition: var(--transition); font-size: 0.82rem; }
         .footer-links a:hover { color: var(--primary-light); }
-        .footer-bottom { text-align: center; padding-top: 22px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.82rem; }
-        .music-player { position: fixed; bottom: 28px; right: 20px; z-index: 100; }
-        .music-toggle { width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, var(--primary), var(--secondary)); color: white; border: none; cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; box-shadow: 0 4px 14px var(--primary-glow); transition: var(--transition); }
+        .footer-bottom { text-align: center; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.78rem; }
+        .music-player { position: fixed; bottom: 25px; right: 18px; z-index: 100; }
+        .music-toggle { width: 44px; height: 44px; border-radius: 50%; background: linear-gradient(135deg, var(--primary), var(--secondary)); color: white; border: none; cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 1rem; box-shadow: 0 4px 14px var(--primary-glow); transition: var(--transition); }
         .music-toggle:hover { transform: scale(1.08); }
-        .toast { position: fixed; bottom: 28px; left: 50%; transform: translateX(-50%); background-color: var(--green); color: white; padding: 12px 26px; border-radius: 50px; font-weight: 600; z-index: 3000; opacity: 0; transition: opacity 0.3s ease; box-shadow: var(--shadow-lg); pointer-events: none; white-space: nowrap; font-size: 0.88rem; }
+        .toast { position: fixed; bottom: 25px; left: 50%; transform: translateX(-50%); background-color: var(--green); color: white; padding: 11px 22px; border-radius: 50px; font-weight: 600; z-index: 3000; opacity: 0; transition: opacity 0.3s ease; box-shadow: var(--shadow-lg); pointer-events: none; white-space: nowrap; font-size: 0.82rem; }
         .toast.show { opacity: 1; }
-        .support-fab { position: fixed; bottom: 100px; right: 20px; z-index: 999; display: flex; flex-direction: column; align-items: center; gap: 6px; }
-        .support-fab .support-label { background: rgba(10, 10, 18, 0.9); color: var(--muted); padding: 4px 12px; border-radius: 20px; font-size: 0.62rem; font-weight: 600; letter-spacing: 0.4px; border: 1px solid var(--border); backdrop-filter: blur(5px); -webkit-backdrop-filter: blur(5px); white-space: nowrap; }
-        .support-btn { width: 56px; height: 56px; border-radius: 50%; background: linear-gradient(135deg, #0ea5e9, #2563eb); color: white; border: none; cursor: pointer; box-shadow: 0 4px 20px rgba(14, 165, 233, 0.4); transition: var(--transition); display: flex; align-items: center; justify-content: center; font-size: 1.8rem; text-decoration: none; position: relative; animation: supportPulse 2.5s ease-in-out infinite; }
-        .support-btn:hover { transform: scale(1.08); box-shadow: 0 6px 30px rgba(14, 165, 233, 0.6); }
-        .support-btn .support-badge { position: absolute; top: -4px; right: -4px; background: #ef4444; color: white; font-size: 0.52rem; font-weight: 800; padding: 2px 6px; border-radius: 10px; border: 2px solid var(--dark); animation: blink 1.8s ease-in-out infinite; }
-        @keyframes supportPulse { 0%, 100% { box-shadow: 0 4px 20px rgba(14, 165, 233, 0.35); } 50% { box-shadow: 0 4px 40px rgba(14, 165, 233, 0.7); } }
+        .support-fab { position: fixed; bottom: 85px; right: 18px; z-index: 999; display: flex; flex-direction: column; align-items: center; gap: 5px; }
+        .support-fab .support-label { background: rgba(10, 10, 18, 0.9); color: var(--muted); padding: 3px 10px; border-radius: 20px; font-size: 0.58rem; font-weight: 600; letter-spacing: 0.4px; border: 1px solid var(--border); backdrop-filter: blur(5px); -webkit-backdrop-filter: blur(5px); white-space: nowrap; }
+        .support-btn { width: 50px; height: 50px; border-radius: 50%; background: linear-gradient(135deg, #0ea5e9, #2563eb); color: white; border: none; cursor: pointer; box-shadow: 0 4px 18px rgba(14, 165, 233, 0.4); transition: var(--transition); display: flex; align-items: center; justify-content: center; font-size: 1.5rem; text-decoration: none; position: relative; animation: supportPulse 2.5s ease-in-out infinite; }
+        .support-btn:hover { transform: scale(1.08); box-shadow: 0 6px 25px rgba(14, 165, 233, 0.6); }
+        .support-btn .support-badge { position: absolute; top: -4px; right: -4px; background: #ef4444; color: white; font-size: 0.48rem; font-weight: 800; padding: 2px 5px; border-radius: 10px; border: 2px solid var(--dark); animation: blink 1.8s ease-in-out infinite; }
+        @keyframes supportPulse { 0%, 100% { box-shadow: 0 4px 18px rgba(14, 165, 233, 0.35); } 50% { box-shadow: 0 4px 35px rgba(14, 165, 233, 0.7); } }
         @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
         @media (max-width: 1024px) { .products-grid { grid-template-columns: repeat(2, 1fr); } }
         @media (max-width: 768px) {
-            body { padding-top: 64px; }
-            .header-container { padding: 12px 0; }
-            .nav-links { position: fixed; top: 64px; left: 0; width: 100%; background-color: rgba(10, 10, 18, 0.98); flex-direction: column; padding: 20px; gap: 16px; transform: translateY(-100%); opacity: 0; transition: transform 0.3s ease, opacity 0.3s ease; border-bottom: 1px solid var(--border); z-index: 999; box-shadow: var(--shadow-md); }
+            body { padding-top: 60px; }
+            .header-container { padding: 10px 0; }
+            .nav-links { position: fixed; top: 60px; left: 0; width: 100%; background-color: rgba(10, 10, 18, 0.98); flex-direction: column; padding: 18px; gap: 14px; transform: translateY(-100%); opacity: 0; transition: transform 0.3s ease, opacity 0.3s ease; border-bottom: 1px solid var(--border); z-index: 999; box-shadow: var(--shadow-md); }
             .nav-links.active { transform: translateY(0); opacity: 1; }
             .mobile-menu-btn { display: block; }
-            .hero { padding: 56px 0 40px; }
-            .hero-badges { flex-direction: column; align-items: stretch; gap: 8px; max-width: 380px; margin-left: auto; margin-right: auto; }
+            .hero { padding: 50px 0 35px; }
+            .hero-badges { flex-direction: column; align-items: stretch; gap: 6px; max-width: 350px; margin-left: auto; margin-right: auto; }
             .badge { justify-content: center; }
-            .hero-cta { flex-direction: column; align-items: center; gap: 12px; }
-            .hero-cta .btn { width: 100%; max-width: 280px; }
-            .products-grid { grid-template-columns: 1fr; gap: 18px; }
-            .product-card { max-width: 450px; margin: 0 auto; width: 100%; }
-            .section-title { margin-bottom: 32px; }
-            .channels-grid, .security-grid, .testimonials-grid { grid-template-columns: 1fr; max-width: 450px; margin: 0 auto; }
-            .footer-content { grid-template-columns: 1fr; text-align: center; gap: 24px; }
+            .hero-cta { flex-direction: column; align-items: center; gap: 10px; }
+            .hero-cta .btn { width: 100%; max-width: 260px; }
+            .products-grid { grid-template-columns: 1fr; gap: 16px; }
+            .product-card { max-width: 420px; margin: 0 auto; width: 100%; }
+            .section-title { margin-bottom: 28px; }
+            .channels-grid, .security-grid, .testimonials-grid { grid-template-columns: 1fr; max-width: 420px; margin: 0 auto; }
+            .footer-content { grid-template-columns: 1fr; text-align: center; gap: 22px; }
             .footer-links { display: flex; flex-direction: column; align-items: center; }
-            .modal-content { padding: 28px 20px; }
-            .support-fab { bottom: 88px; right: 14px; }
-            .support-btn { width: 50px; height: 50px; font-size: 1.5rem; }
-            .support-fab .support-label { font-size: 0.55rem; padding: 3px 8px; }
-            .promo-timer { padding: 12px 16px; gap: 10px; }
-            .timer-text { font-size: 0.9rem; }
-            .timer-clock { font-size: 1.3rem; padding: 4px 12px; }
+            .modal-content { padding: 24px 18px; }
+            .support-fab { bottom: 75px; right: 12px; }
+            .support-btn { width: 44px; height: 44px; font-size: 1.3rem; }
+            .support-fab .support-label { font-size: 0.5rem; padding: 2px 7px; }
+            .promo-timer { padding: 10px 14px; gap: 8px; }
+            .timer-text { font-size: 0.82rem; }
+            .timer-clock { font-size: 1.2rem; padding: 3px 10px; }
         }
         @media (max-width: 480px) {
-            .logo { font-size: 1.3rem; }
-            .logo .pro-badge { font-size: 0.55rem; padding: 2px 6px; }
-            .hero h1 { font-size: 1.7rem; }
-            .product-info h3 { font-size: 1.1rem; }
-            .current-price { font-size: 1.6rem; }
-            .btn, .btn-buy { padding: 12px 16px; font-size: 0.9rem; }
-            .music-player { bottom: 24px; right: 12px; }
-            .support-fab { bottom: 80px; right: 10px; }
-            .support-btn { width: 44px; height: 44px; font-size: 1.3rem; }
-            .crypto-amount { font-size: 1.6rem; }
+            .logo { font-size: 1.2rem; }
+            .logo .pro-badge { font-size: 0.5rem; padding: 2px 5px; }
+            .hero h1 { font-size: 1.6rem; }
+            .product-info h3 { font-size: 1.05rem; }
+            .current-price { font-size: 1.5rem; }
+            .btn, .btn-buy, .btn-special-buy { padding: 11px 14px; font-size: 0.85rem; }
+            .music-player { bottom: 20px; right: 10px; }
+            .support-fab { bottom: 70px; right: 8px; }
+            .support-btn { width: 40px; height: 40px; font-size: 1.1rem; }
+            .crypto-amount { font-size: 1.5rem; }
         }
     </style>
 </head>
 <body>
+
     <header id="mainHeader">
         <div class="container header-container">
-            <a href="#" class="logo">COLAB HOT<span>PRO</span><span class="pro-badge">PRO</span></a>
+            <a href="#" class="logo"><span class="logo-icon"><i class="fas fa-bolt"></i></span>COLAB HOT<span>PRO</span><span class="pro-badge">PRO</span></a>
             <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu"><i class="fas fa-bars"></i></button>
             <div class="nav-links" id="navLinks">
                 <a href="#products" class="nav-link">Tools</a>
                 <a href="#kl-remota" class="nav-link">KL Remote</a>
-                <a href="#especiais" class="nav-link">Specials</a>
+                <a href="#especiais" class="nav-link">Special</a>
                 <a href="#channels" class="nav-link">Channels</a>
                 <a href="#security" class="nav-link">Security</a>
                 <a href="#testimonials" class="nav-link">Reviews</a>
@@ -278,7 +280,7 @@
 
     <div class="support-fab">
         <span class="support-label"><i class="fas fa-headset"></i> SUPPORT</span>
-        <a href="https://t.me/suphotvip" target="_blank" class="support-btn" aria-label="Telegram Support">
+        <a href="https://t.me/suphotvip" target="_blank" class="support-btn" aria-label="Support on Telegram">
             <i class="fab fa-telegram-plane"></i>
             <span class="support-badge">ON</span>
         </a>
@@ -286,22 +288,22 @@
 
     <section class="hero">
         <div class="container">
-            <h1>PROFESSIONAL DIGITAL SOLUTIONS</h1>
-            <p>Automate, scale, and monetize with high-performance tools. Advanced technology, total security, and automatic delivery.</p>
+            <h1>PROFESSIONAL DIGITAL TOOLS</h1>
+            <p>Automate, scale and monetize with high-performance tools. Advanced technology, total security and automatic delivery.</p>
             <div class="hero-badges">
-                <div class="badge"><i class="fas fa-shield-alt"></i><span>100% Safe Environment</span></div>
-                <div class="badge"><i class="fas fa-rocket"></i><span>Automatic Delivery</span></div>
+                <div class="badge"><i class="fas fa-shield-alt"></i><span>100% Secure</span></div>
+                <div class="badge"><i class="fas fa-rocket"></i><span>Auto Delivery</span></div>
                 <div class="badge"><i class="fas fa-headset"></i><span>24/7 Support</span></div>
-                <div class="badge"><i class="fas fa-gem"></i><span>7-Day Guarantee</span></div>
+                <div class="badge"><i class="fas fa-gem"></i><span>7-Day Warranty</span></div>
             </div>
             <div class="hero-cta">
-                <a href="#products" class="btn btn-primary"><i class="fas fa-shopping-cart"></i> See Tools</a>
+                <a href="#products" class="btn btn-primary"><i class="fas fa-shopping-cart"></i> View Tools</a>
                 <a href="#kl-remota" class="btn btn-gold"><i class="fas fa-crown"></i> KL Remote BT MOB</a>
             </div>
         </div>
     </section>
 
-    <div class="container" style="margin-bottom: 20px;">
+    <div class="container" style="margin-bottom: 15px;">
         <div class="promo-timer">
             <i class="fas fa-hourglass-half"></i>
             <span class="timer-text">FLASH SALE ends in:</span>
@@ -313,7 +315,7 @@
         <div class="container">
             <div class="section-title">
                 <h2>OUR TOOLS</h2>
-                <p>Choose the ideal solution for your digital business</p>
+                <p>Choose the perfect solution for your digital business</p>
             </div>
             <div class="products-grid">
                 <div class="product-card">
@@ -329,10 +331,10 @@
                         </div>
                         <div class="product-actions">
                             <select class="select-option" id="manycam-select">
-                                <option value="11.90" data-product="ManyCam + Full Screen Method">Standard - $11.90</option>
+                                <option value="9.90" data-product="ManyCam + Full Screen Method">Standard - $9.90</option>
                                 <option value="29.90" data-product="ManyCam + Full Screen Method (with installation)">With AnyDesk installation - $29.90</option>
                             </select>
-                            <button class="btn btn-primary btn-buy" id="manycam-buy" data-product="ManyCam + Full Screen Method" data-price="11.90"><i class="fas fa-shopping-cart"></i> Buy Now</button>
+                            <button class="btn btn-primary btn-buy" id="manycam-buy" data-product="ManyCam + Full Screen Method" data-price="9.90"><i class="fas fa-shopping-cart"></i> Buy Now</button>
                         </div>
                     </div>
                 </div>
@@ -341,14 +343,14 @@
                     <div class="product-image"><i class="fas fa-video"></i></div>
                     <div class="product-info">
                         <h3>ManyCam PRO</h3>
-                        <div class="product-price"><span class="current-price">$9.90</span><span class="original-price">$17.90</span></div>
+                        <div class="product-price"><span class="current-price">$8.90</span><span class="original-price">$16.90</span></div>
                         <div class="product-features">
                             <div class="feature"><i class="fas fa-check"></i><span>Full unlocked PRO version</span></div>
                             <div class="feature"><i class="fas fa-check"></i><span>All effects and functions</span></div>
                             <div class="feature"><i class="fas fa-check"></i><span>Unlimited use</span></div>
                             <div class="feature"><i class="fas fa-check"></i><span>Free updates</span></div>
                         </div>
-                        <div class="product-actions"><button class="btn btn-primary btn-buy" data-product="ManyCam PRO" data-price="9.90"><i class="fas fa-shopping-cart"></i> Buy Now</button></div>
+                        <div class="product-actions"><button class="btn btn-primary btn-buy" data-product="ManyCam PRO" data-price="8.90"><i class="fas fa-shopping-cart"></i> Buy Now</button></div>
                     </div>
                 </div>
                 <div class="product-card">
@@ -356,14 +358,14 @@
                     <div class="product-image"><i class="fab fa-whatsapp"></i></div>
                     <div class="product-info">
                         <h3>WhatsApp Full Screen Method</h3>
-                        <div class="product-price"><span class="current-price">$7.90</span><span class="original-price">$14.00</span></div>
+                        <div class="product-price"><span class="current-price">$6.90</span><span class="original-price">$12.00</span></div>
                         <div class="product-features">
                             <div class="feature"><i class="fas fa-check"></i><span>Full screen video call on PC</span></div>
                             <div class="feature"><i class="fas fa-check"></i><span>Requires ManyCam installed</span></div>
                             <div class="feature"><i class="fas fa-check"></i><span>No black borders</span></div>
                             <div class="feature"><i class="fas fa-check"></i><span>Simple setup</span></div>
                         </div>
-                        <div class="product-actions"><button class="btn btn-primary btn-buy" data-product="WhatsApp Full Screen Method" data-price="7.90"><i class="fas fa-shopping-cart"></i> Buy Now</button></div>
+                        <div class="product-actions"><button class="btn btn-primary btn-buy" data-product="WhatsApp Full Screen Method" data-price="6.90"><i class="fas fa-shopping-cart"></i> Buy Now</button></div>
                     </div>
                 </div>
                 <div class="product-card">
@@ -371,15 +373,15 @@
                     <div class="product-image"><i class="fas fa-sync-alt"></i></div>
                     <div class="product-info">
                         <h3>Channel Mirror</h3>
-                        <div class="product-price"><span class="current-price">$15.90</span><span class="original-price">$52.90</span></div>
+                        <div class="product-price"><span class="current-price">$14.90</span><span class="original-price">$49.90</span></div>
                         <div class="product-features">
-                            <div class="feature"><i class="fas fa-check"></i><span>Clones channels in real time</span></div>
-                            <div class="feature"><i class="fas fa-check"></i><span>Automatically replaces links</span></div>
+                            <div class="feature"><i class="fas fa-check"></i><span>Clone channels in real time</span></div>
+                            <div class="feature"><i class="fas fa-check"></i><span>Auto remove and replace links</span></div>
                             <div class="feature"><i class="fas fa-check"></i><span>Custom footer</span></div>
                             <div class="feature"><i class="fas fa-check"></i><span>Multiple replacement links</span></div>
                         </div>
                         <div class="video-container"><iframe src="https://www.youtube.com/embed/HmgPtpo80vM" frameborder="0" allowfullscreen></iframe></div>
-                        <div class="product-actions"><button class="btn btn-primary btn-buy" data-product="Channel Mirror" data-price="15.90"><i class="fas fa-shopping-cart"></i> Buy Now</button><a href="https://www.youtube.com/watch?v=HmgPtpo80vM" target="_blank" class="btn btn-secondary btn-small"><i class="fab fa-youtube"></i> Tutorial</a></div>
+                        <div class="product-actions"><button class="btn btn-primary btn-buy" data-product="Channel Mirror" data-price="14.90"><i class="fas fa-shopping-cart"></i> Buy Now</button><a href="https://www.youtube.com/watch?v=HmgPtpo80vM" target="_blank" class="btn btn-secondary btn-small"><i class="fab fa-youtube"></i> Tutorial</a></div>
                     </div>
                 </div>
                 <div class="product-card">
@@ -387,15 +389,15 @@
                     <div class="product-image"><i class="fas fa-copy"></i></div>
                     <div class="product-info">
                         <h3>Channel Cloner</h3>
-                        <div class="product-price"><span class="current-price">$15.90</span><span class="original-price">$42.90</span></div>
+                        <div class="product-price"><span class="current-price">$14.90</span><span class="original-price">$39.90</span></div>
                         <div class="product-features">
-                            <div class="feature"><i class="fas fa-check"></i><span>Clones content from channels/groups</span></div>
-                            <div class="feature"><i class="fas fa-check"></i><span>Forwards to any of your channels</span></div>
+                            <div class="feature"><i class="fas fa-check"></i><span>Clone content from channels/groups</span></div>
+                            <div class="feature"><i class="fas fa-check"></i><span>Forward to any of your channels</span></div>
                             <div class="feature"><i class="fas fa-check"></i><span>Unlimited usage</span></div>
                             <div class="feature"><i class="fas fa-check"></i><span>Advanced filters</span></div>
                         </div>
                         <div class="video-container"><iframe src="https://www.youtube.com/embed/S65f1lhob8w?start=2" frameborder="0" allowfullscreen></iframe></div>
-                        <div class="product-actions"><button class="btn btn-primary btn-buy" data-product="Channel Cloner" data-price="15.90"><i class="fas fa-shopping-cart"></i> Buy Now</button><a href="https://www.youtube.com/watch?v=S65f1lhob8w&t=2s" target="_blank" class="btn btn-secondary btn-small"><i class="fab fa-youtube"></i> Tutorial</a></div>
+                        <div class="product-actions"><button class="btn btn-primary btn-buy" data-product="Channel Cloner" data-price="14.90"><i class="fas fa-shopping-cart"></i> Buy Now</button><a href="https://www.youtube.com/watch?v=S65f1lhob8w&t=2s" target="_blank" class="btn btn-secondary btn-small"><i class="fab fa-youtube"></i> Tutorial</a></div>
                     </div>
                 </div>
                 <div class="product-card">
@@ -403,15 +405,15 @@
                     <div class="product-image"><i class="fas fa-cut"></i></div>
                     <div class="product-info">
                         <h3>Bulk Media Editor</h3>
-                        <div class="product-price"><span class="current-price">$8.90</span><span class="original-price">$12.90</span></div>
+                        <div class="product-price"><span class="current-price">$7.90</span><span class="original-price">$11.90</span></div>
                         <div class="product-features">
-                            <div class="feature"><i class="fas fa-check"></i><span>Cuts 1000+ images at once</span></div>
+                            <div class="feature"><i class="fas fa-check"></i><span>Cut 1000+ images at once</span></div>
                             <div class="feature"><i class="fas fa-check"></i><span>Automatic watermark</span></div>
                             <div class="feature"><i class="fas fa-check"></i><span>Speed and protection</span></div>
                             <div class="feature"><i class="fas fa-check"></i><span>Multiple formats</span></div>
                         </div>
                         <div class="video-container"><iframe src="https://www.youtube.com/embed/O8DK-F4r6hw?start=3" frameborder="0" allowfullscreen></iframe></div>
-                        <div class="product-actions"><button class="btn btn-primary btn-buy" data-product="Bulk Media Editor" data-price="8.90"><i class="fas fa-shopping-cart"></i> Buy Now</button><a href="https://www.youtube.com/watch?v=O8DK-F4r6hw&t=3s" target="_blank" class="btn btn-secondary btn-small"><i class="fab fa-youtube"></i> Tutorial</a></div>
+                        <div class="product-actions"><button class="btn btn-primary btn-buy" data-product="Bulk Media Editor" data-price="7.90"><i class="fas fa-shopping-cart"></i> Buy Now</button><a href="https://www.youtube.com/watch?v=O8DK-F4r6hw&t=3s" target="_blank" class="btn btn-secondary btn-small"><i class="fab fa-youtube"></i> Tutorial</a></div>
                     </div>
                 </div>
                 <div class="product-card">
@@ -421,8 +423,8 @@
                         <h3>Member Extractor</h3>
                         <div class="product-price"><span class="current-price">$49.90</span><span class="original-price">$70.00</span></div>
                         <div class="product-features">
-                            <div class="feature"><i class="fas fa-check"></i><span>Extracts members from groups/channels</span></div>
-                            <div class="feature"><i class="fas fa-check"></i><span>Adds them to your group automatically</span></div>
+                            <div class="feature"><i class="fas fa-check"></i><span>Extract members from groups/channels</span></div>
+                            <div class="feature"><i class="fas fa-check"></i><span>Add them to your group automatically</span></div>
                             <div class="feature"><i class="fas fa-check"></i><span>Lifetime license</span></div>
                             <div class="feature"><i class="fas fa-check"></i><span>Tutorial included</span></div>
                         </div>
@@ -452,17 +454,17 @@
                         <h3>Telegram Members</h3>
                         <div class="product-features">
                             <div class="feature"><i class="fas fa-check"></i><span>Real members for groups/channels</span></div>
-                            <div class="feature"><i class="fas fa-check"></i><span>Automatic delivery after confirmation</span></div>
+                            <div class="feature"><i class="fas fa-check"></i><span>Automated delivery after confirmation</span></div>
                             <div class="feature"><i class="fas fa-check"></i><span>Custom packages</span></div>
                         </div>
                         <div class="product-actions">
                             <select id="telegram-members-option" class="select-option">
-                                <option value="8.90" data-product="1,000 Telegram members">1,000 members — $8.90</option>
-                                <option value="16.90" data-product="2,000 Telegram members">2,000 members — $16.90</option>
-                                <option value="39.90" data-product="5,000 Telegram members">5,000 members — $39.90</option>
-                                <option value="68.90" data-product="10,000 Telegram members">10,000 members — $68.90</option>
+                                <option value="6.90" data-product="1,000 Telegram members">1,000 members — $6.90</option>
+                                <option value="13.90" data-product="2,000 Telegram members">2,000 members — $13.90</option>
+                                <option value="32.90" data-product="5,000 Telegram members">5,000 members — $32.90</option>
+                                <option value="54.90" data-product="10,000 Telegram members">10,000 members — $54.90</option>
                             </select>
-                            <button class="btn btn-primary btn-buy" id="buy-telegram-members" data-product="1,000 Telegram members" data-price="8.90"><i class="fas fa-shopping-cart"></i> Buy Now</button>
+                            <button class="btn btn-primary btn-buy" id="buy-telegram-members" data-product="1,000 Telegram members" data-price="6.90"><i class="fas fa-shopping-cart"></i> Buy Now</button>
                         </div>
                     </div>
                 </div>
@@ -491,11 +493,11 @@
                             <div class="feature"><i class="fas fa-check-circle"></i><span>🔓 Bypass included</span></div>
                         </div>
                         <select class="select-option" id="kl-special-select">
-                            <option value="79.90" data-product="KL REMOTE BT MOB V4.2 (Weekly)">Weekly - $79.90</option>
-                            <option value="149.90" data-product="KL REMOTE BT MOB V4.2 (Monthly)">Monthly - $149.90</option>
-                            <option value="329.90" data-product="KL REMOTE BT MOB V4.2 (Lifetime)">Lifetime - $329.90</option>
+                            <option value="59.90" data-product="KL REMOTE BT MOB V4.2 (Weekly)">Weekly - $59.90</option>
+                            <option value="129.90" data-product="KL REMOTE BT MOB V4.2 (Monthly)">Monthly - $129.90</option>
+                            <option value="299.90" data-product="KL REMOTE BT MOB V4.2 (Lifetime)">Lifetime - $299.90</option>
                         </select>
-                        <div class="product-actions"><button class="btn btn-primary btn-buy btn-special-buy" id="kl-special-buy" data-product="KL REMOTE BT MOB V4.2 (Weekly)" data-price="79.90"><i class="fas fa-shopping-cart"></i> Buy Now</button></div>
+                        <div class="product-actions"><button class="btn btn-primary btn-buy btn-special-buy" id="kl-special-buy" data-product="KL REMOTE BT MOB V4.2 (Weekly)" data-price="59.90"><i class="fas fa-shopping-cart"></i> Buy Now</button></div>
                     </div>
                 </div>
                 <div class="product-card special-card">
@@ -513,7 +515,7 @@
                         </div>
                         <select class="select-option" id="kl-v45-select">
                             <option value="299.90" data-product="KL REMOTE BT MOB V4.5 (Monthly)">Monthly - $299.90</option>
-                            <option value="549.90" data-product="KL REMOTE BT MOB V4.5 (Lifetime)">Lifetime - $549.90</option>
+                            <option value="539.90" data-product="KL REMOTE BT MOB V4.5 (Lifetime)">Lifetime - $539.90</option>
                         </select>
                         <div class="product-actions"><button class="btn btn-primary btn-buy btn-special-buy" id="kl-v45-buy" data-product="KL REMOTE BT MOB V4.5 (Monthly)" data-price="299.90"><i class="fas fa-shopping-cart"></i> Buy Now</button></div>
                     </div>
@@ -526,7 +528,7 @@
                         <div class="product-features">
                             <div class="feature"><i class="fas fa-bolt"></i><span>⚡ Extremely optimized - zero delay</span></div>
                             <div class="feature"><i class="fas fa-credit-card"></i><span>💳 Gpay included</span></div>
-                            <div class="feature"><i class="fas fa-unlock"></i><span>🔓 Full bypass included</span></div>
+                            <div class="feature"><i class="fas fa-unlock"></i><span>🔓 Complete bypass included</span></div>
                             <div class="feature"><i class="fas fa-download"></i><span>🔧 Installation included</span></div>
                             <div class="feature"><i class="fas fa-users"></i><span>👥 Up to 3 simultaneous users</span></div>
                             <div class="feature"><i class="fas fa-check-circle"></i><span>✅ Latest update</span></div>
@@ -566,7 +568,7 @@
                         <h3>REAL-TIME AI VOICE CLONER</h3>
                         <div class="product-price"><span class="current-price">$109.90</span></div>
                         <div class="product-features">
-                            <div class="feature"><i class="fas fa-check-circle"></i><span>🧠 Clones any voice</span></div>
+                            <div class="feature"><i class="fas fa-check-circle"></i><span>🧠 Clone any voice</span></div>
                             <div class="feature"><i class="fas fa-headset"></i><span>🆘 Support included</span></div>
                         </div>
                         <div class="product-actions"><button class="btn btn-primary btn-buy btn-special-buy" data-product="REAL-TIME AI VOICE CLONER" data-price="109.90"><i class="fas fa-shopping-cart"></i> Buy Now</button></div>
@@ -577,12 +579,12 @@
                     <div class="product-image"><i class="fas fa-wave-square"></i></div>
                     <div class="product-info">
                         <h3>BASIC AI VOICE MODIFIER</h3>
-                        <div class="product-price"><span class="current-price">$59.90</span></div>
+                        <div class="product-price"><span class="current-price">$54.90</span></div>
                         <div class="product-features">
                             <div class="feature"><i class="fas fa-check-circle"></i><span>⏳ 90 days access</span></div>
                             <div class="feature"><i class="fas fa-download"></i><span>🔧 Installation included</span></div>
                         </div>
-                        <div class="product-actions"><button class="btn btn-primary btn-buy btn-special-buy" data-product="BASIC AI VOICE MODIFIER" data-price="59.90"><i class="fas fa-shopping-cart"></i> Buy Now</button></div>
+                        <div class="product-actions"><button class="btn btn-primary btn-buy btn-special-buy" data-product="BASIC AI VOICE MODIFIER" data-price="54.90"><i class="fas fa-shopping-cart"></i> Buy Now</button></div>
                     </div>
                 </div>
             </div>
@@ -591,9 +593,9 @@
 
     <section id="channels" class="channel-links">
         <div class="container">
-            <div class="section-title"><h2>OFFICIAL CHANNEL & FEEDBACKS</h2><p>Connect with our community and see real reviews</p></div>
+            <div class="section-title"><h2>OFFICIAL CHANNEL & FEEDBACK</h2><p>Connect with our community and see real reviews</p></div>
             <div class="channels-grid">
-                <div class="channel-card"><i class="fab fa-telegram"></i><h3>Official Channel</h3><p>Join our official Telegram channel for news, updates, and exclusive support.</p><a href="https://t.me/+Dij9Byo_W4k1ZWYx" target="_blank" class="btn btn-primary"><i class="fab fa-telegram"></i> Access Channel</a></div>
+                <div class="channel-card"><i class="fab fa-telegram"></i><h3>Official Channel</h3><p>Join our official Telegram channel for news, updates and exclusive support.</p><a href="https://t.me/+Dij9Byo_W4k1ZWYx" target="_blank" class="btn btn-primary"><i class="fab fa-telegram"></i> Access Channel</a></div>
                 <div class="channel-card"><i class="fas fa-comment-dots"></i><h3>Real Feedbacks</h3><p>See reviews and testimonials from customers who already purchased.</p><a href="https://t.me/+NcURgd7COrVhYTUx" target="_blank" class="btn btn-primary"><i class="fab fa-telegram"></i> View Feedbacks</a></div>
             </div>
         </div>
@@ -604,9 +606,9 @@
             <div class="section-title"><h2>100% SECURE PURCHASE</h2><p>All transactions are protected and your data is always safe</p></div>
             <div class="security-grid">
                 <div class="security-item"><i class="fas fa-lock"></i><h3>Secure Payment</h3><p>End-to-end encryption.</p></div>
-                <div class="security-item"><i class="fas fa-shield-alt"></i><h3>7-Day Guarantee</h3><p>Money back without bureaucracy.</p></div>
+                <div class="security-item"><i class="fas fa-shield-alt"></i><h3>7-Day Warranty</h3><p>Money back guarantee.</p></div>
                 <div class="security-item"><i class="fas fa-headset"></i><h3>24/7 Support</h3><p>Specialized team available.</p></div>
-                <div class="security-item"><i class="fas fa-bolt"></i><h3>Automatic Delivery</h3><p>Access released after confirmation.</p></div>
+                <div class="security-item"><i class="fas fa-bolt"></i><h3>Auto Delivery</h3><p>Access released after confirmation.</p></div>
             </div>
         </div>
     </section>
@@ -616,9 +618,9 @@
             <div class="section-title"><h2>REAL REVIEWS</h2><p>See what our customers are saying</p></div>
             <div class="testimonials-grid">
                 <div class="testimonial-card"><p class="testimonial-text">Bought ManyCam PRO and it worked perfectly! Fast and automatic delivery.</p><p class="testimonial-author">Carlos M.</p></div>
-                <div class="testimonial-card"><p class="testimonial-text">Channel Mirror revolutionized my business. Immediate access.</p><p class="testimonial-author">Maria L.</p></div>
+                <div class="testimonial-card"><p class="testimonial-text">The Channel Mirror revolutionized my business. Immediate access.</p><p class="testimonial-author">Maria L.</p></div>
                 <div class="testimonial-card"><p class="testimonial-text">Product arrived on time, worked as promised. Highly recommend!</p><p class="testimonial-author">Ana P.</p></div>
-                <div class="testimonial-card"><p class="testimonial-text">Easy to use and exactly what I needed. Excellent automatic delivery.</p><p class="testimonial-author">João S.</p></div>
+                <div class="testimonial-card"><p class="testimonial-text">Easy to use and exactly what I needed. Excellent auto delivery.</p><p class="testimonial-author">John S.</p></div>
             </div>
         </div>
     </section>
@@ -626,12 +628,12 @@
     <section id="faq" class="faq">
         <div class="container">
             <div class="section-title"><h2>FREQUENTLY ASKED QUESTIONS</h2><p>Clarify your doubts about our products and services</p></div>
-            <div class="faq-item active"><div class="faq-question"><span>How do I buy?</span><i class="fas fa-chevron-down"></i></div><div class="faq-answer"><p>Click "Buy Now", our USDT (crypto) wallet will be displayed. Send the exact amount and access is automatically released.</p></div></div>
+            <div class="faq-item active"><div class="faq-question"><span>How do I buy?</span><i class="fas fa-chevron-down"></i></div><div class="faq-answer"><p>Click "Buy Now", our USDT wallet will be displayed. Send the exact amount and access is released automatically.</p></div></div>
             <div class="faq-item"><div class="faq-question"><span>How do I receive the products?</span><i class="fas fa-chevron-down"></i></div><div class="faq-answer"><p>Delivery is automatic. After payment confirmation on the network, you receive access immediately.</p></div></div>
-            <div class="faq-item"><div class="faq-question"><span>Do the products have a warranty?</span><i class="fas fa-chevron-down"></i></div><div class="faq-answer"><p>Yes! 7-day warranty against technical issues on our side.</p></div></div>
-            <div class="faq-item"><div class="faq-question"><span>What is the difference between the KL Remote BT MOB versions?</span><i class="fas fa-chevron-down"></i></div><div class="faq-answer"><p>V4.2 offers the basics with bypass included. V4.5 includes complete installation + dedicated VPS. V5.1.0 is the most advanced, with zero delay optimization, Gpay included, full bypass, and support for up to 3 simultaneous users.</p></div></div>
-            <div class="faq-item"><div class="faq-question"><span>Can I pay with cryptocurrencies?</span><i class="fas fa-chevron-down"></i></div><div class="faq-answer"><p>Yes! We accept USDT TRC-20. At checkout, select the "Crypto" option and send the equivalent amount to the displayed address. After confirmation, your access is automatically released.</p></div></div>
-            <div class="faq-item"><div class="faq-question"><span>Is there a free trial of KL Remote?</span><i class="fas fa-chevron-down"></i></div><div class="faq-answer"><p>No. We make it very clear that there are no free trials. Only serious and decided clients.</p></div></div>
+            <div class="faq-item"><div class="faq-question"><span>Do products have a warranty?</span><i class="fas fa-chevron-down"></i></div><div class="faq-answer"><p>Yes! 7-day warranty against technical issues on our side.</p></div></div>
+            <div class="faq-item"><div class="faq-question"><span>What's the difference between KL Remote versions?</span><i class="fas fa-chevron-down"></i></div><div class="faq-answer"><p>V4.2 offers basic features with bypass. V4.5 includes full installation + dedicated VPS. V5.1.0 is the most advanced, with zero delay optimization, Gpay included, complete bypass and support for up to 3 simultaneous users.</p></div></div>
+            <div class="faq-item"><div class="faq-question"><span>Can I pay with crypto?</span><i class="fas fa-chevron-down"></i></div><div class="faq-answer"><p>Yes! We accept USDT TRC-20. At checkout, select "Crypto" and send the exact amount to the displayed address.</p></div></div>
+            <div class="faq-item"><div class="faq-question"><span>Is there a free test for KL Remote?</span><i class="fas fa-chevron-down"></i></div><div class="faq-answer"><p>No. We make it clear that there are no free tests. Only serious and committed customers.</p></div></div>
         </div>
     </section>
 
@@ -639,30 +641,27 @@
         <div class="modal-content">
             <button class="close-modal" id="closeModal" aria-label="Close">&times;</button>
             <h3 class="modal-title">CHECKOUT</h3>
-            <p class="modal-subtitle">Payment exclusively via Crypto (USDT TRC-20)</p>
+            <p class="modal-subtitle">Payment via Crypto (USDT TRC-20)</p>
             <div class="modal-product-info">
                 <span class="modal-product-name" id="modalProductName">—</span>
                 <span class="modal-product-price" id="modalProductPrice">$0.00</span>
             </div>
-            <div class="payment-tabs">
-                <div class="payment-tab active" data-tab="crypto">
-                    <i class="fab fa-bitcoin"></i> Crypto (USDT)
-                    <span>TRC-20</span>
+            <div class="crypto-box">
+                <p class="crypto-amount-label">Amount to pay (USDT TRC-20)</p>
+                <p class="crypto-amount" id="cryptoAmount">0.00</p>
+                <p class="crypto-currency">USDT</p>
+                <p class="crypto-address-label">Wallet address:</p>
+                <div class="crypto-address" id="cryptoAddress">TNqwcs8yarxAZLtwZzgzk4MS4Uy6sC87f3</div>
+                <button class="btn-copiar-crypto" id="btnCopiarCrypto"><i class="fas fa-copy"></i> Copy Address</button>
+                <div class="crypto-note"><i class="fas fa-info-circle"></i><span>Send exactly the amount in USDT to the address above. After confirmation on the network, your access will be released automatically.</span></div>
+                <div class="txid-input-group">
+                    <label for="txidInput">Transaction ID (TXID):</label>
+                    <input type="text" id="txidInput" placeholder="Paste your transaction hash here" autocomplete="off">
                 </div>
-            </div>
-            <div class="payment-pane active" id="pane-crypto">
-                <div class="crypto-box">
-                    <p class="crypto-amount-label">Amount to pay (USDT TRC-20)</p>
-                    <p class="crypto-amount" id="cryptoAmount">0.00</p>
-                    <p class="crypto-currency">USDT</p>
-                    <p class="crypto-address-label">Wallet address:</p>
-                    <div class="crypto-address" id="cryptoAddress">TNqwcs8yarxAZLtwZzgzk4MS4Uy6sC87f3</div>
-                    <button class="btn-copiar-crypto" id="btnCopiarCrypto"><i class="fas fa-copy"></i> Copy Address</button>
-                    <div class="crypto-note"><i class="fas fa-info-circle"></i><span>Send exactly the amount in USDT to the address above. After confirmation on the network, your access will be automatically released.</span></div>
-                </div>
+                <button class="btn-verify-crypto" id="btnVerifyCrypto"><i class="fas fa-check-circle"></i> Verify Payment</button>
             </div>
             <div class="modal-telegram">
-                <p>Questions? Talk to our support:</p>
+                <p>Having issues? Contact our support:</p>
                 <a href="https://t.me/suphotvip" target="_blank" class="btn btn-secondary btn-small"><i class="fab fa-telegram"></i> @suphotvip</a>
             </div>
         </div>
@@ -671,52 +670,54 @@
     <footer>
         <div class="container">
             <div class="footer-content">
-                <div class="footer-column"><h4>COLAB HOT PRO</h4><p>Professional digital tools for automation, management, and high performance.</p></div>
-                <div class="footer-column"><h4>Quick Links</h4><ul class="footer-links"><li><a href="#products">Tools</a></li><li><a href="#kl-remota">KL Remote</a></li><li><a href="#especiais">Specials</a></li><li><a href="#channels">Channels</a></li><li><a href="#faq">FAQ</a></li></ul></div>
-                <div class="footer-column"><h4>Products</h4><ul class="footer-links"><li><a href="#" class="footer-buy-link" data-product="Channel Cloner" data-price="15.90">Channel Cloner</a></li><li><a href="#" class="footer-buy-link" data-product="Channel Mirror" data-price="15.90">Channel Mirror</a></li><li><a href="#" class="footer-buy-link" data-product="Complete Combo" data-price="59.90">Complete Combo</a></li></ul></div>
+                <div class="footer-column"><h4>COLAB HOT PRO</h4><p>Professional digital tools for automation, management and high performance.</p></div>
+                <div class="footer-column"><h4>Quick Links</h4><ul class="footer-links"><li><a href="#products">Tools</a></li><li><a href="#kl-remota">KL Remote</a></li><li><a href="#especiais">Special</a></li><li><a href="#channels">Channels</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+                <div class="footer-column"><h4>Products</h4><ul class="footer-links"><li><a href="#" class="footer-buy-link" data-product="Channel Cloner" data-price="14.90">Channel Cloner</a></li><li><a href="#" class="footer-buy-link" data-product="Channel Mirror" data-price="14.90">Channel Mirror</a></li><li><a href="#" class="footer-buy-link" data-product="Complete Combo" data-price="59.90">Complete Combo</a></li></ul></div>
             </div>
-            <div class="footer-bottom"><p>© 2024 COLAB HOT PRO. All rights reserved.</p></div>
+            <div class="footer-bottom"><p>© 2024 COLAB HOT PRO. All rights reserved.</p><p style="margin-top:6px;font-size:0.72rem;">Contact: @suphotvip on Telegram</p></div>
         </div>
     </footer>
 
     <div class="music-player"><button class="music-toggle" id="musicToggle"><i class="fas fa-play"></i></button></div>
     <div class="toast" id="toast"></div>
+    <audio id="backgroundMusic" loop><source src="music2.mp3" type="audio/mpeg"></audio>
 
     <script>
         (() => {
             'use strict';
             const OFFICIAL_PRICES = Object.freeze({
-                'ManyCam + Full Screen Method': 11.90,
+                'ManyCam + Full Screen Method': 9.90,
                 'ManyCam + Full Screen Method (with installation)': 29.90,
-                'ManyCam PRO': 9.90,
-                'WhatsApp Full Screen Method': 7.90,
-                'Channel Mirror': 15.90,
-                'Channel Cloner': 15.90,
-                'Bulk Media Editor': 8.90,
+                'ManyCam PRO': 8.90,
+                'WhatsApp Full Screen Method': 6.90,
+                'Channel Mirror': 14.90,
+                'Channel Cloner': 14.90,
+                'Bulk Media Editor': 7.90,
                 'Member Extractor': 49.90,
                 'Complete Combo': 59.90,
-                '1,000 Telegram members': 8.90,
-                '2,000 Telegram members': 16.90,
-                '5,000 Telegram members': 39.90,
-                '10,000 Telegram members': 68.90,
-                'KL REMOTE BT MOB V4.2 (Weekly)': 79.90,
-                'KL REMOTE BT MOB V4.2 (Monthly)': 149.90,
-                'KL REMOTE BT MOB V4.2 (Lifetime)': 329.90,
+                '1,000 Telegram members': 6.90,
+                '2,000 Telegram members': 13.90,
+                '5,000 Telegram members': 32.90,
+                '10,000 Telegram members': 54.90,
+                'KL REMOTE BT MOB V4.2 (Weekly)': 59.90,
+                'KL REMOTE BT MOB V4.2 (Monthly)': 129.90,
+                'KL REMOTE BT MOB V4.2 (Lifetime)': 299.90,
                 'KL REMOTE BT MOB V4.5 (Monthly)': 299.90,
-                'KL REMOTE BT MOB V4.5 (Lifetime)': 549.90,
+                'KL REMOTE BT MOB V4.5 (Lifetime)': 539.90,
                 'KL REMOTE BT MOB V5.1.0 (Monthly)': 499.90,
                 'KL REMOTE BT MOB V5.1.0 (Lifetime)': 999.90,
                 'REAL-TIME DEEPFAKE': 149.90,
                 'REAL-TIME AI VOICE CLONER': 109.90,
-                'BASIC AI VOICE MODIFIER': 59.90
+                'BASIC AI VOICE MODIFIER': 54.90
             });
+            Object.defineProperty(window, 'OFFICIAL_PRICES', { value: OFFICIAL_PRICES, writable: false, configurable: false });
 
             function validatePrice(productName, price) {
                 const official = OFFICIAL_PRICES[productName];
                 return official !== undefined && Math.abs(official - price) < 0.01;
             }
 
-            const USDT_RATE = 1.00; // 1 USDT = 1 USD
+            const USDT_RATE = 5.50;
             let currentProduct = { productName: '', price: 0 };
 
             function showToast(msg, type = 'success') {
@@ -741,19 +742,21 @@
             startPromoTimer();
 
             function updateCryptoAmount() {
-                const amountUsd = currentProduct.price;
-                document.getElementById('cryptoAmount').textContent = amountUsd.toFixed(2);
+                const amountBrl = currentProduct.price;
+                const amountUsdt = (amountBrl / USDT_RATE).toFixed(2);
+                document.getElementById('cryptoAmount').textContent = amountUsdt;
             }
 
             function openModal(productName, price) {
                 if (!validatePrice(productName, price)) {
-                    showToast('⚠️ SECURITY ERROR: Invalid product price.', 'error');
+                    showToast('⚠️ SECURITY ERROR: Invalid product value.', 'error');
                     return;
                 }
                 currentProduct = { productName, price };
                 document.getElementById('modalProductName').textContent = productName;
                 document.getElementById('modalProductPrice').textContent = '$' + price.toFixed(2);
                 updateCryptoAmount();
+                document.getElementById('txidInput').value = '';
                 document.getElementById('paymentModal').classList.add('active');
                 document.body.style.overflow = 'hidden';
             }
@@ -766,14 +769,18 @@
             document.querySelectorAll('.btn-buy').forEach(btn => {
                 btn.addEventListener('click', function(e) {
                     e.preventDefault();
-                    openModal(this.dataset.product, parseFloat(this.dataset.price));
+                    const productName = this.dataset.product;
+                    const price = parseFloat(this.dataset.price);
+                    openModal(productName, price);
                 });
             });
 
             document.querySelectorAll('.footer-buy-link').forEach(link => {
                 link.addEventListener('click', function(e) {
                     e.preventDefault();
-                    openModal(this.dataset.product, parseFloat(this.dataset.price));
+                    const productName = this.dataset.product;
+                    const price = parseFloat(this.dataset.price);
+                    openModal(productName, price);
                 });
             });
 
@@ -808,7 +815,17 @@
                     btn.innerHTML = '<i class="fas fa-check"></i> Copied!';
                     showToast('USDT address copied!','success');
                     setTimeout(() => { btn.classList.remove('copied'); btn.innerHTML = '<i class="fas fa-copy"></i> Copy Address'; }, 3000);
-                } catch { showToast('Copy manually the address.','error'); }
+                } catch { showToast('Copy the address manually.','error'); }
+            });
+
+            document.getElementById('btnVerifyCrypto').addEventListener('click', () => {
+                const txid = document.getElementById('txidInput').value.trim();
+                if (!txid) {
+                    showToast('Please paste your transaction ID (TXID).', 'error');
+                    return;
+                }
+                showToast('⚠️ Payment not found. Contact @suphotvip to confirm your purchase.', 'error');
+                document.getElementById('txidInput').value = '';
             });
 
             document.getElementById('closeModal').addEventListener('click', closeModal);
@@ -836,6 +853,32 @@
                 });
             });
 
+            const music = document.getElementById('backgroundMusic');
+            const mToggle = document.getElementById('musicToggle');
+            let playing = false;
+            if (music && mToggle) {
+                music.volume = 0.2;
+                mToggle.addEventListener('click', () => {
+                    playing ? (music.pause(), mToggle.innerHTML='<i class="fas fa-play"></i>', playing=false)
+                            : music.play().then(() => { mToggle.innerHTML='<i class="fas fa-pause"></i>'; playing=true; }).catch(()=>{});
+                });
+            }
+
+            const fp = [
+                {n:'ManyCam + Method', p:'$9.90'}, {n:'ManyCam PRO', p:'$8.90'}, {n:'Channel Mirror', p:'$14.90'},
+                {n:'Channel Cloner', p:'$14.90'}, {n:'Complete Combo', p:'$59.90'}, {n:'KL Weekly', p:'$59.90'},
+                {n:'KL Monthly', p:'$129.90'}, {n:'KL Lifetime', p:'$299.90'}, {n:'Deepfake', p:'$149.90'}
+            ];
+            const fn = ['Carlos','Ana','John','Maria','Peter','Fernanda'];
+            const fi = ['S.','M.','P.','R.','F.'];
+            function fakeBuy() {
+                const p = fp[Math.floor(Math.random() * fp.length)];
+                const n = fn[Math.floor(Math.random() * fn.length)] + ' ' + fi[Math.floor(Math.random() * fi.length)];
+                showToast(`${n} bought ${p.n} for ${p.p}`, 'info');
+                setTimeout(fakeBuy, 180000 + Math.random() * 120000);
+            }
+            setTimeout(fakeBuy, 60000);
+
             setInterval(() => {
                 document.querySelectorAll('[data-price]').forEach(el => {
                     const productName = el.getAttribute('data-product');
@@ -845,21 +888,6 @@
                     }
                 });
             }, 3000);
-
-            const fp = [
-                {n:'ManyCam PRO', p:'$9.90'}, {n:'Channel Mirror', p:'$15.90'}, {n:'Channel Cloner', p:'$15.90'},
-                {n:'Complete Combo', p:'$59.90'}, {n:'KL Weekly', p:'$79.90'}, {n:'KL Monthly', p:'$149.90'},
-                {n:'KL Lifetime', p:'$329.90'}, {n:'Deepfake', p:'$149.90'}, {n:'Voice Cloner', p:'$109.90'}
-            ];
-            const fn = ['Carlos','Ana','João','Maria','Pedro','Fernanda'];
-            const fi = ['S.','M.','P.','R.','F.'];
-            function fakeBuy() {
-                const p = fp[Math.floor(Math.random() * fp.length)];
-                const n = fn[Math.floor(Math.random() * fn.length)] + ' ' + fi[Math.floor(Math.random() * fi.length)];
-                showToast(`${n} bought ${p.n} for ${p.p}`, 'info');
-                setTimeout(fakeBuy, 180000 + Math.random() * 120000);
-            }
-            setTimeout(fakeBuy, 60000);
         })();
     </script>
 </body>
